@@ -75,7 +75,7 @@ Underpinning isn’t a one-day job. Here’s a typical workflow most contractors
 
 **3. Custom Solution:** The team designs an underpinning plan using the most effective method.
 
-**4. Excavation:** Small sections under the [Foundation Advice](https://www.perfectconstruction.com.au/) are carefully dug out.
+**4. Excavation:** Small sections under the [**Foundation Advice**](https://www.perfectconstruction.com.au/) are carefully dug out.
 
 **5. Stabilisation:** Concrete, screw piles, or resin are installed beneath the weakened areas.
 
