@@ -3,7 +3,7 @@ _**“Underpinning is a vital solution for stabilizing Melbourne’s aging found
 ![alt](https://t1300420000011837.p.clickup-attachments.com/t1300420000011837/eeaeb78b-34c0-4cc9-bbcf-114760692506/image.png)
 
 
-Discover how experienced [_**Underpinning Contractors Melbourne**_](https://www.perfectconstruction.com.au/commercial-underpinning/) tackle foundation issues. Get expert insights on underpinning in Melbourne and protect your property.
+Discover how experienced [**Underpinning Contractors Melbourne**](https://www.perfectconstruction.com.au/commercial-underpinning/) tackle foundation issues. Get expert insights on underpinning in Melbourne and protect your property.
 
 
 Have you ever wondered if your home’s foundation is truly reliable? Here’s a controversial truth: the majority of older buildings in Melbourne were never designed to handle the demands of today’s climate and soil conditions. That’s why so many homeowners find themselves searching for the best underpinning contractors Melbourne offers. The reality is, outdated construction techniques and unpredictable soil movement have made underpinning in Melbourne a critical service for property owners across the city.
@@ -103,8 +103,7 @@ It’s not enough to simply hire the first contractor you find online. A 2023 in
 
 You wouldn’t trust an unqualified doctor with your health; don’t gamble with your building’s foundation either. [**Contact**](https://www.perfectconstruction.com.au/contact/) our experienced team today for expert advice and a reliable solution to protect your property’s foundation.
 
-**The [Cost of Underpinning in Melbourne**](https://www.perfectconstruction.com.au/what-is-underpinning/)
-
+**The** [**Cost of Underpinning in Melbourne**](https://www.perfectconstruction.com.au/what-is-underpinning/)
 
 No two jobs are priced the same, but most underpinning contractors Melbourne estimate costs between $15,000 and $35,000 for a standard residential property. Factors impacting price include:
 
