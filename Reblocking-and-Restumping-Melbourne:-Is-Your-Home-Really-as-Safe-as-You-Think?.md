@@ -73,12 +73,11 @@ Curious about what actually happens during reblocking and restumping in Melbourn
 **1. Inspection:** Professionals survey your home to determine the extent of stump failure and select the most suitable materials.
 
  
-
-**2. Preparation: **Furniture is moved, and floor coverings are protected. Access points are established for safe stump removal.
+**2. Preparation:** Furniture is moved, and floor coverings are protected. Access points are established for safe stump removal.
 
  
 
-**3. Lifting the House: **Hydraulic jacks carefully raise the affected sections of the house to relieve pressure on the old stumps.
+**3. Lifting the House:** Hydraulic jacks carefully raise the affected sections of the house to relieve pressure on the old stumps.
 
  
 
@@ -164,7 +163,7 @@ Want your new foundations to last? Here are a few tips:
 
  
 
-Taking these steps helps preserve the investment you’ve made in your home’s stability. [Contact](https://www.perfectconstruction.com.au/contact/) our professional team today to discuss your needs and keep your home's foundation strong, stable, and secure for years to come.
+Taking these steps helps preserve the investment you’ve made in your home’s stability. [**Contact**](https://www.perfectconstruction.com.au/contact/) our professional team today to discuss your needs and keep your home's foundation strong, stable, and secure for years to come.
 
  
 
