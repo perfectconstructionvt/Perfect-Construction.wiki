@@ -72,7 +72,7 @@ Ignoring an uneven floor can be expensive in the long run. Here’s what’s at 
 
  
 
-If you’re considering house levelling Melbourne solutions, acting early can save your home and your wallet. Call Now: (0406884649) our Melbourne house levelling experts today to arrange an inspection and get a reliable, cost-effective solution for your property.
+If you’re considering house levelling Melbourne solutions, acting early can save your home and your wallet. **Call Now: (0406884649)** our Melbourne house levelling experts today to arrange an inspection and get a reliable, cost-effective solution for your property.
 
  
 
@@ -160,7 +160,7 @@ Melbourne’s weather is notorious for rapid shifts. One week of heavy rain foll
 
  
 
-Local councils often recommend annual inspections for homes over 30 years old. And with the costs of ignoring the problem potentially running into tens of thousands, prevention is always better than cure. [Contact](https://www.perfectconstruction.com.au/contact/) our experienced underpinning specialists in Melbourne today to book an inspection and get professional advice before minor issues turn into costly structural problems.
+Local councils often recommend annual inspections for homes over 30 years old. And with the costs of ignoring the problem potentially running into tens of thousands, prevention is always better than cure. [**Contact**](https://www.perfectconstruction.com.au/contact/) our experienced underpinning specialists in Melbourne today to book an inspection and get professional advice before minor issues turn into costly structural problems.
 
  
 
